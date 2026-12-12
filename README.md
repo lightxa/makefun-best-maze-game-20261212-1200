@@ -9,7 +9,7 @@ Build a complete, original maze game that plays offline in a desktop browser fro
 ## Run it
 
 ```sh
-node
+node main.ts
 ```
 
 ---
